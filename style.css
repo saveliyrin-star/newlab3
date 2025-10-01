@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #000; 
+    color: #eee; 
+    overflow-x: hidden; 
+    position: relative; 
+}
+
+.snow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1; 
+    background-image: 
+        radial-gradient(white 1px, transparent 0),
+        radial-gradient(white 1px, transparent 0),
+        radial-gradient(white 1px, transparent 0);
+    background-repeat: repeat;
+    background-size: 50px 50px, 70px 70px, 90px 90px;
+    background-position: 0 0, 25px 25px, 50px 50px;
+    animation: snowfall 15s linear infinite;
+}
+
+@keyframes snowfall {
+    from { background-position: 0 0, 25px 25px, 50px 50px; }
+    to { background-position: 0 500px, 25px 500px, 50px 500px; }
+}
+
+
+main {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9); 
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5); 
+    border-radius: 8px;
+    position: relative; 
+    z-index: 1;
+    color: #333; 
+}
+
+header {
+    background-color: rgba(0, 86, 179, 0.8); 
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+section {
+    padding: 15px 0;
+}
+
+section h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: square;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
+
+.code-placeholder {
+    background-color: #272822;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 4px;
+    overflow-x: auto;
+    text-align: center;
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.code-placeholder pre {
+    margin: 0;
+    padding: 0;
+}
+
+.code-placeholder code {
+    font-family: 'Consolas', 'Monaco', monospace;
+    color: #66d9ef;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+    font-size: 0.8em;
+    position: relative;
+    z-index: 1;
+}
